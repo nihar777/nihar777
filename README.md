@@ -1,6 +1,8 @@
 # Nihar Devmurari
 
-### React Native Developer | 5+ Years of Experience | iOS & Android | TypeScript
+### React Native Platform & Infrastructure Engineer | TypeScript | Open Source Contributor
+
+Contributor to **[react-native-reanimated](https://github.com/software-mansion/react-native-reanimated/pull/11526)** (Software Mansion), **[Mattermost](https://github.com/mattermost/mattermost-mobile/pulls?q=is%3Apr+author%3Anihar777)** and the **[React Native CLI](https://github.com/react-native-community/cli/pulls?q=is%3Apr+author%3Anihar777)**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://in.linkedin.com/in/nihar-d-a71022116)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2F855A?style=flat&logo=google-chrome&logoColor=white)](https://nihar7.vercel.app)
@@ -11,9 +13,9 @@
 
 ## About Me
 
-I'm a React Native Developer with **5+ years of experience** building and maintaining mobile applications for iOS and Android.
+I'm a React Native engineer with **6+ years of experience**, working on the layer beneath the app: build systems, native module wiring, CLI tooling, caching and cross-platform correctness.
 
-My experience spans mobile application development, API integrations, application architecture, performance optimization, debugging and production releases. I've worked on products across social networking, fintech, travel, education and e-commerce, collaborating with international clients and teams.
+Alongside production mobile work, I contribute to the React Native ecosystem — Android build-system fixes in Reanimated, config loading in the React Native CLI, and platform and caching fixes in Mattermost's React Native client. I also maintain an open-source TypeScript developer tool for diagnosing Apollo cache defects.
 
 - Currently working as a **Software Engineer at IndiaNIC Infotech Limited**.
 - Experienced in developing and maintaining production React Native applications.
@@ -24,6 +26,21 @@ My experience spans mobile application development, API integrations, applicatio
 - Creator of [Apollo Cache Copilot](https://github.com/nihar777/apollo-cache-copilot), an open-source TypeScript developer tool and MCP server.
 
 I enjoy solving engineering problems, improving existing codebases and building reliable mobile experiences.
+
+---
+
+## Open Source Contributions
+
+Merged pull requests in projects maintained by Software Mansion, Mattermost and the LMCache team.
+
+| Project | Pull Request | What it fixed |
+|---|---|---|
+| **react-native-reanimated** <br><sub>Software Mansion</sub> | [#11526](https://github.com/software-mansion/react-native-reanimated/pull/11526) | Android codegen headers were read from the wrong directory; resolved them from the library's own path |
+| **mattermost-mobile** | [#10370](https://github.com/mattermost/mattermost-mobile/pull/10370) | Android back gesture was not handled on Settings sub-screens |
+| **mattermost-mobile** | [#10365](https://github.com/mattermost/mattermost-mobile/pull/10365) | OpenGraph image cache collided across posts; keyed the cache by image URL |
+| **LMCache** | [#6996](https://github.com/LMCache/LMCache/pull/6996) | Observability init tests leaked a running EventBus |
+
+**Open work in review:** [react-native-community/cli #2896](https://github.com/react-native-community/cli/pull/2896) and [#2897](https://github.com/react-native-community/cli/pull/2897) (config loading and command diagnostics) · [mattermost-mobile #10356](https://github.com/mattermost/mattermost-mobile/pull/10356) (URL scheme allowlist for markdown autolinks) · [cspell #9766](https://github.com/streetsidesoftware/cspell/pull/9766).
 
 ---
 
