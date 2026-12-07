@@ -40,7 +40,7 @@ Merged pull requests in projects maintained by Software Mansion, Mattermost and 
 | **mattermost-mobile** | [#10365](https://github.com/mattermost/mattermost-mobile/pull/10365) | OpenGraph image cache collided across posts; keyed the cache by image URL |
 | **LMCache** | [#6996](https://github.com/LMCache/LMCache/pull/6996) | Observability init tests leaked a running EventBus |
 
-**Open work in review:** [react-native-community/cli #2896](https://github.com/react-native-community/cli/pull/2896) and [#2897](https://github.com/react-native-community/cli/pull/2897) (config loading and command diagnostics) · [mattermost-mobile #10356](https://github.com/mattermost/mattermost-mobile/pull/10356) (URL scheme allowlist for markdown autolinks) · [cspell #9766](https://github.com/streetsidesoftware/cspell/pull/9766).
+**Open work in review:** [react-native-community/cli #2896](https://github.com/react-native-community/cli/pull/2896) and [#2897](https://github.com/react-native-community/cli/pull/2897) (config loading and command diagnostics) · [mattermost-mobile #10356](https://github.com/mattermost/mattermost-mobile/pull/10356) (URL scheme allowlist for markdown autolinks) · [mattermost-mobile #10421](https://github.com/mattermost/mattermost-mobile/pull/10421) (check cached file size before reusing a downloaded file) · [cspell #9766](https://github.com/streetsidesoftware/cspell/pull/9766).
 
 ---
 
