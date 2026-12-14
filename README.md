@@ -13,7 +13,7 @@ Contributor to **[react-native-reanimated](https://github.com/software-mansion/r
 
 ## About Me
 
-I'm a React Native engineer with **6+ years of experience**, working on the layer beneath the app: build systems, native module wiring, CLI tooling, caching and cross-platform correctness.
+I'm a React Native engineer with **5+ years of experience**, working on the layer beneath the app: build systems, native module wiring, CLI tooling, caching and cross-platform correctness.
 
 Alongside production mobile work, I contribute to the React Native ecosystem — Android build-system fixes in Reanimated, config loading in the React Native CLI, and platform and caching fixes in Mattermost's React Native client. I also maintain an open-source TypeScript developer tool for diagnosing Apollo cache defects.
 
