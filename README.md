@@ -31,16 +31,17 @@ I enjoy solving engineering problems, improving existing codebases and building 
 
 ## Open Source Contributions
 
-Merged pull requests in projects maintained by Software Mansion, Mattermost and the LMCache team.
+Merged pull requests in projects maintained by Software Mansion, Mattermost, PostHog and the LMCache team.
 
 | Project | Pull Request | What it fixed |
 |---|---|---|
 | **react-native-reanimated** <br><sub>Software Mansion</sub> | [#11526](https://github.com/software-mansion/react-native-reanimated/pull/11526) | Android codegen headers were read from the wrong directory; resolved them from the library's own path |
 | **mattermost-mobile** | [#10370](https://github.com/mattermost/mattermost-mobile/pull/10370) | Android back gesture was not handled on Settings sub-screens |
 | **mattermost-mobile** | [#10365](https://github.com/mattermost/mattermost-mobile/pull/10365) | OpenGraph image cache collided across posts; keyed the cache by image URL |
+| **posthog-js** <br><sub>PostHog</sub> | [#6192](https://github.com/PostHog/posthog-js/pull/6192) | React Native plugin failed with 34 compiler errors on Xcode 26.0–26.2; `pod install` now fails early and names the Xcode version |
 | **LMCache** | [#6996](https://github.com/LMCache/LMCache/pull/6996) | Observability init tests leaked a running EventBus |
 
-**Open work in review:** [react-native-community/cli #2896](https://github.com/react-native-community/cli/pull/2896) and [#2897](https://github.com/react-native-community/cli/pull/2897) (config loading and command diagnostics) · [mattermost-mobile #10356](https://github.com/mattermost/mattermost-mobile/pull/10356) (URL scheme allowlist for markdown autolinks) · [mattermost-mobile #10421](https://github.com/mattermost/mattermost-mobile/pull/10421) (check cached file size before reusing a downloaded file) · [cspell #9766](https://github.com/streetsidesoftware/cspell/pull/9766).
+**Open work in review:** [react-native-community/cli #2896](https://github.com/react-native-community/cli/pull/2896) and [#2897](https://github.com/react-native-community/cli/pull/2897) (config loading and command diagnostics) · [mattermost-mobile #10356](https://github.com/mattermost/mattermost-mobile/pull/10356) (URL scheme allowlist for markdown autolinks) · [mattermost-mobile #10421](https://github.com/mattermost/mattermost-mobile/pull/10421) (check cached file size before reusing a downloaded file).
 
 ---
 
