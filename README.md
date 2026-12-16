@@ -195,18 +195,6 @@ A professional networking and referral application.
 
 ---
 
-## GitHub Statistics
-
-<p align="center">
-  <img src="https://nihar-readme-stats.vercel.app/api?username=nihar777&show_icons=true&hide_border=true&rank_icon=github" alt="Nihar's GitHub Statistics" />
-</p>
-
-<p align="center">
-  <img src="https://nihar-readme-stats.vercel.app/api/top-langs/?username=nihar777&layout=compact&hide_border=true" alt="Most Used Languages" />
-</p>
-
----
-
 
 ## GitHub Statistics
 
@@ -219,8 +207,6 @@ A professional networking and referral application.
 </p>
 
 ---
-
-
 
 
 ## Professional Experience
